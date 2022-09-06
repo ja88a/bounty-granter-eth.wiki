@@ -1,1 +1,10 @@
-Welcome to the funding-granter wiki!
+# Purpose
+## General
+## Addressed problem
+## Proposed solution
+
+# Challenges
+
+# Use Cases
+
+
