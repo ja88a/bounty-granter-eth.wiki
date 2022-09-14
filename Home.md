@@ -1,4 +1,4 @@
-# Welcome to the Bebop Bounty Granter wiki!
+# Welcome to the Bounty Granter wiki!
 
 Available resources:
 * [Project Overview](./Project-Overview): purpose, context & proposal
