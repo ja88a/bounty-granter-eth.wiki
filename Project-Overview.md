@@ -9,7 +9,7 @@ This solution is about defining and controlling the disbursements of project gra
 
 Instead of paying straight the whole amount of a proposed initiative once it is approved by a DAO community, we propose to have clear installment payments defined over time and/or rated per its completed achievements.
 
-Like if we pay for repairing our house roof or building a new web site, this is costly and we want it done properly. So we usually agree on paying 30% of the agreed total billing amount at the beginning, have eventually an intermediary payment, then the remaining amount is paid once finished & validated. Those terms and conditions are reported explicitly in a written contract which signature by both parties enable the project to start.
+When we pay for repairing our house roof or building a web site, this is costly and we want it done properly. So we usually agree on paying 30% of the agreed total billing amount, have eventual intermediary payments, then the remaining amount is paid once finished & validated. Those terms and conditions are reported explicitly in a written contract which signature by both parties enable the project to start and act as a remedy in case features are not completed, based on facts.
 
 ## Proposed solution
 
@@ -25,8 +25,8 @@ Corresponding feature and flow supports are:
 
 # Challenges
 
-* Managing the numerous actors and the management of their rights: DAO (community) and sub-DAO (committees) & contract-based permissions management
-* The definition of dev projects must be both easy in terms of UX and complete enough to enable their staggered payments and support oracle-based evaluations of their completion
+* Managing the numerous actors and their action rights: DAO governance, sub-DAOs (committees) composition & contract-based permissions
+* The definition of dev projects must be both easy in terms of UX and complete enough to enable their staggered payments, and support for oracle-based evaluations of their completion
 * Allocated funds must be safely managed, by carefully respecting both investors and executors' rights
 
 # Use Cases
