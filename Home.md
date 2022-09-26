@@ -4,9 +4,7 @@
 
 ## Context
 
-The development of this Web3 dApp has been initiated in the context of the ETHGlobal [ETHOnline 2022 hackathon](https://ethglobal.com/events/ethonline2022).
-
-This project's page is available [here](https://ethglobal.com/showcase/funding-granter-sfc1o).
+The development of this Web3 dApp has been initiated in the context of the ETHGlobal [ETHOnline 2022 hackathon](https://ethglobal.com/events/ethonline2022). This project's page is available [here](https://ethglobal.com/showcase/funding-granter-sfc1o).
 
 
 ## Available resources
