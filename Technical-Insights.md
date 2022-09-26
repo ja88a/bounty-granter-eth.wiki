@@ -13,14 +13,21 @@ Technical foundations:
 
 # Flows
 
+## Project Grant definition & execution flows - Overview
 ![Project Grants Definition and Execution HL flows](https://github.com/ja88a/bounty-granter-eth/raw/main/media/bounty-granter_arch-overview_v1-Flow%20Project%20Def.png)
+
 
 # Architecture
 
+## On-chain main Contracts & integration of partner solutions
+
 ![On chain solution HL overview and partner solutions](https://github.com/ja88a/bounty-granter-eth/raw/main/media/bounty-granter_arch-overview_v1-HL%20Contracts%20and%20Partners_w.png)
+
 
 # Integrated Solutions
 
 ## āut
+
+### Āut integration overview
 
 ![Aut based DAO management](https://github.com/ja88a/bounty-granter-eth/raw/main/media/bounty-granter_arch-overview_v1-DAO-Aut%20integration.png)
